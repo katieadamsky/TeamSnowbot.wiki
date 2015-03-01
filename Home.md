@@ -21,3 +21,8 @@ V1_11
 
 Slight formatting adjustments were made to the display.
 
+
+V1_20
+3/1/15
+
+Since an RPS platform was built on the robot, the RPS commands were added back in.
