@@ -25,4 +25,9 @@ Slight formatting adjustments were made to the display.
 V1_20
 3/1/15
 
-Since an RPS platform was built on the robot, the RPS commands were added back in. Each encoder and the CdS cell were assigned to a different IO port
+Since an RPS platform was built on the robot, the RPS commands were added back in. Each encoder and the CdS cell were assigned to a different IO port.
+
+V1_30 - SUCCESS
+3/2/15
+
+This version is the one that finally completed the performance test. Each motor turned in the opposite direction, so the signs had to be switched on the left side motor commands. These same adjustments would have to be made to the RPS related commands, so they were commented out to accommodate the deadline, to be added back in at a later date. Also, a bug in the cds cell was fixed, changing the threshold value and changing it from a digital input pin to an analog one. 
