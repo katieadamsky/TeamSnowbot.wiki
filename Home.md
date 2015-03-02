@@ -30,4 +30,4 @@ Since an RPS platform was built on the robot, the RPS commands were added back i
 V1_30 - SUCCESS
 3/2/15
 
-This version is the one that finally completed the performance test. Each motor turned in the opposite direction, so the signs had to be switched on the left side motor commands. These same adjustments would have to be made to the RPS related commands, so they were commented out to accommodate the deadline, to be added back in at a later date. Also, a bug in the cds cell was fixed, changing the threshold value and changing it from a digital input pin to an analog one. 
+This version is the one that finally completed the performance test. Each motor turned in the opposite direction, so the signs had to be switched on the right side motor commands. These same adjustments would have to be made to the RPS related commands, so they were commented out to accommodate the deadline, to be added back in at a later date. Also, a bug in the cds cell was fixed, changing the threshold value and changing it from a digital input pin to an analog one. 
