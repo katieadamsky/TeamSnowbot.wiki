@@ -53,3 +53,8 @@ V2_10
 *3/4/15*
 
 The servo min and max were experimentally determined. Positioning was changed to use the move_up_ramp function first, then the position_to_buttons from the top of the ramp.
+
+V2_11
+*3/4/15*
+
+Coordinate values and distances were adjusted for clearing obstacles.
