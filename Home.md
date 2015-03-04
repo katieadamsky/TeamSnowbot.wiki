@@ -48,3 +48,8 @@ V2_00
 *3/4/15*
 
 Several functions to press the buttons were added in, using fake values, since this cannot be determined experimentally until the robot's mechanism is built. A new positioning function was added to move the robot to the top of the ramp, then to the buttons. 
+
+V2_10
+*3/4/15*
+
+The servo min and max were experimentally determined. Positioning was changed to use the move_up_ramp function first, then the position_to_buttons from the top of the ramp.
