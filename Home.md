@@ -27,8 +27,9 @@ V1_20
 
 Since an RPS platform was built on the robot, the RPS commands were added back in. Each encoder and the CdS cell were assigned to a different IO port.
 
-V1_30 - SUCCESS
+V1_30
 *3/2/15*
+__SUCCESS__
 
 This version is the one that finally completed the performance test. Each motor turned in the opposite direction, so the signs had to be switched on the right side motor commands. These same adjustments would have to be made to the RPS related commands, so they were commented out to accommodate the deadline, to be added back in at a later date. Also, a bug in the cds cell was fixed, changing the threshold value and changing it from a digital input pin to an analog one. 
 
@@ -58,3 +59,14 @@ V2_11
 *3/4/15*
 
 Coordinate values and distances were adjusted for clearing obstacles.
+
+V2_20
+*3/4/15*
+
+Values were further adjusted.
+
+V2_30
+*3/6/15*
+__SUCCESS__
+
+A bug involving positioning was fixed. The method of pressing the buttons was adjusted to have the robot simply ram the wall.
