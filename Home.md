@@ -70,3 +70,8 @@ V2_30
 __SUCCESS__
 
 A bug involving positioning was fixed. The method of pressing the buttons was adjusted to have the robot simply ram the wall.
+
+V2_40
+*3/7/15*
+
+The bug in the check_heading function causing the robot to spin in circles was fixed. A decision structure was added in to decide when to press each button.
