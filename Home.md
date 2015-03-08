@@ -75,3 +75,8 @@ V2_40
 *3/7/15*
 
 The bug in the check_heading function causing the robot to spin in circles was fixed. A decision structure was added in to decide when to press each button.
+
+V2_50
+*3/8/15*
+
+The robot was given more space in front of the wall to adjust its servo. More information was printed to the screen for debugging purposes.
