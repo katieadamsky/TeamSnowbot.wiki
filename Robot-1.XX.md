@@ -1,1 +1,43 @@
-FEDJASIWJEIRQE
+
+**************************************************************************************************************
+
+V1_00
+*2/26/15*
+
+Original code created for the first performance test. The program was designed for the robot to start when a light turned on, and drive to the upper level using a combination of rotary encoding and RPS (Robot Positioning System) data to position it.
+
+
+
+V1_10
+*2/27/15*
+
+Since the robot mechanism to support the RPS data had not been constructed yet, all functions and commands related to the RPS were removed. The start light function was debugged, and the threshold value for the start light was changed.
+
+
+
+V1_11
+*2/27/15*
+
+Slight formatting adjustments were made to the display.
+
+
+V1_20
+*3/1/15*
+
+Since an RPS platform was built on the robot, the RPS commands were added back in. Each encoder and the CdS cell were assigned to a different IO port.
+
+V1_30
+*3/2/15*
+__SUCCESS__
+
+This version is the one that finally completed the performance test. Each motor turned in the opposite direction, so the signs had to be switched on the right side motor commands. These same adjustments would have to be made to the RPS related commands, so they were commented out to accommodate the deadline, to be added back in at a later date. Also, a bug in the cds cell was fixed, changing the threshold value and changing it from a digital input pin to an analog one. 
+
+V1_42
+*3/2/15*
+
+All backwards motor commands were fixed, and RPS was added back in. Sleeps in the RPS functions were made shorter to increase speed.
+
+V1_50
+*3/3/15*
+
+The pulse lengths and coordinates of the RPS commands were updated to accommodate the higher-powered motors. 
