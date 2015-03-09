@@ -1,4 +1,4 @@
-##Version 1 included all the motion of the robot. It was programmed to start with a light signal, and synthesized rotary encoding with the Robot Positioning System for accurate positioning.
+### Version 1 included all the motion of the robot. It was programmed to start with a light signal, and synthesized rotary encoding with the Robot Positioning System for accurate positioning.
 
 V1_00
 *2/26/15*
