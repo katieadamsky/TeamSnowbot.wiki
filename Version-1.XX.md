@@ -1,5 +1,5 @@
 *Version 1 included all the motion of the robot. It was programmed to start with a light signal, and synthesized rotary encoding with the Robot Positioning System for accurate positioning.*
-
+***
 V1_00
 *2/26/15*
 
@@ -41,5 +41,3 @@ V1_50
 
 The pulse lengths and coordinates of the RPS commands were updated to accommodate the higher-powered motors. 
 
-
-**************************************************************************************************************
