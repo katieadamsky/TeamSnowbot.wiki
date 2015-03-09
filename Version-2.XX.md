@@ -1,5 +1,5 @@
 *Version 2 contains additional software to press the buttons in the correct order, by interpreting the RPS signals and processing the information to determine the button sequence.*
-
+***
 V2_00
 *3/4/15*
 
@@ -41,4 +41,3 @@ V2_60
 
 The button pressing code was modified again to more correctly position the robot.
 
-************************************************************************************************************
