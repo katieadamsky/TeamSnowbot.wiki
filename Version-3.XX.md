@@ -1,3 +1,5 @@
+*Version 3 enables the robot to pick up the salt bag, drive it into the garage, and safely deposit it.*
+
 V3_00
 *3/9/15*
 
