@@ -16,4 +16,9 @@ V3_11
 
 The tolerances for the 0 degree case of check_heading were returned to 2.
 
-****************************************************************************************************************
+V3_20
+*3/12/15*
+
+Another attempt at fixing the positioning bugs, the robot will now start backwards and drive backwards into the salt bag to save it from the motion of turning. Several RPS commands were removed from move_up_ramp in an effort to simplify its motion.
+
+**************************************************************************************************************
