@@ -21,4 +21,9 @@ V3_20
 
 Another attempt at fixing the positioning bugs, the robot will now start backwards and drive backwards into the salt bag to save it from the motion of turning. Several RPS commands were removed from move_up_ramp in an effort to simplify its motion.
 
+V3_30
+*3/12/15*
+
+The move_forward functions were adjusted to set the motors to a negative percent, rather than making the encoders try to go a negative distance, which doesn't work. This should allow the robot to move normally. Headers were added to increase readability.
+
 **************************************************************************************************************
