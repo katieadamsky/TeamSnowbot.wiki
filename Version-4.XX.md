@@ -1,4 +1,4 @@
-*The ability to turn the crank was added in*
+*Version 4 gives the robot the capability to turn the crank.*
 
 ***
 
