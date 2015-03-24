@@ -6,3 +6,8 @@ V4_00
 *3/23/15*
 
 Position to crank function and skeleton for crank turning function were added. Crank turning function is pending experimental information regarding servo angle and mechanism. check_heading() was revised to account for the QR code being slightly tilted.
+
+V4_10
+*3/24/15*
+
+Crank functions were modified with more precise measurements. The original move_up_ramp was added back in temporarily, for the upcoming performance test.
