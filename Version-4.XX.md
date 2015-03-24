@@ -11,3 +11,8 @@ V4_10
 *3/24/15*
 
 Crank functions were modified with more precise measurements. The original move_up_ramp was added back in temporarily, for the upcoming performance test.
+
+V4_20
+*3/24/15*
+
+RPS is fully operational!!!!! HUZZAH!!!!!!!! Robot accurately positions itself to the crank.
