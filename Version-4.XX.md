@@ -15,14 +15,9 @@ Crank functions were modified with more precise measurements. The original move_
 V4_20
 *3/24/15*
 
-blaze it.
+RPS is fully operational!!!!! HUZZAH!!!!!!!! Robot accurately positions itself to the crank. blaze it.
 
 V4_30
 *3/24/15*
 
 The robot can scoop the salt! HUZZZAH!!!!
-
-V4_20
-*3/24/15*
-
-RPS is fully operational!!!!! HUZZAH!!!!!!!! Robot accurately positions itself to the crank.
