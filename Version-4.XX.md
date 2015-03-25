@@ -1,4 +1,4 @@
-*Version 4 gives the robot the capability to turn the crank.*
+*Version 4 gives the robot the capability to turn the crank. Many functions for synthesizing the robots tasks into one cohesive run are added as well.*
 
 ***
 
