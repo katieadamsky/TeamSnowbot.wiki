@@ -26,4 +26,14 @@ V4_40
 *3/25/15*
 
 Functions to connect all the different tasks together began to be added in.
-Note: in finalcountdown.cpp, a function was written to allow the robot to deliver a fun surprise ;)
+Note: in finalcountdown.cpp, a function was written to allow the robot to deliver a fun surprise ;) see also: darthvader.cpp
+
+V4_50
+*3/25/15*
+
+More connectors were added. Some RPS commands were modified to change direction.
+
+V4_60
+*3/25/15*
+
+Introducing drive_right_backwards and drive_left_backwards to the positioning functions. This enables easier turning when the robot is facing backwards, rather than having to worry about negative signs.
