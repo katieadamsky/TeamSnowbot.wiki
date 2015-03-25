@@ -25,5 +25,5 @@ The robot can scoop the salt! HUZZZAH!!!!
 V4_40
 *3/25/15*
 
-Functions to connect all the different tasks together began to be added in
+Functions to connect all the different tasks together began to be added in.
 Note: in finalcountdown.cpp, a function was written to allow the robot to deliver a fun surprise ;)
