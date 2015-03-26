@@ -37,3 +37,12 @@ V4_60
 *3/25/15*
 
 Introducing drive_right_backwards and drive_left_backwards to the positioning functions. This enables easier turning when the robot is facing backwards, rather than having to worry about negative signs.
+
+V4_70
+*3/26/15*
+
+Positioning was fine-tuned. Many alternative functions were added for trying different ways for the robot to move up the ramp without falling over.
+
+V4_80
+
+move_up_ramp_original1 was the final selection to move up the ramp. Small changes in threshold values for cds were made. Robot can reach crank, if it makes it up the ramp.
