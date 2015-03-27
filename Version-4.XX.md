@@ -46,3 +46,8 @@ Positioning was fine-tuned. Many alternative functions were added for trying dif
 V4_80
 
 move_up_ramp_original1 was the final selection to move up the ramp. Small changes in threshold values for cds were made. Robot can reach crank, if it makes it up the ramp.
+
+V4_90
+*3/27/15*
+
+The crank turned 90 degrees with this module. 
