@@ -16,3 +16,8 @@ V5_02
 *3/30/15*
 
 In crank(), a single equals sign was changed to a double equals sign, to fix the if statement, and allow the crank to turn in the right direction.
+
+V5_10
+*3/30/15*
+
+Many positioning values in move_to_saltbag(), scoop(), position_to_buttons_final(), position_to_crank_final(), and move_to_garage() were adjusted. When deposit_saltbag() got the bag almost inside the garage, the function poke() was added to nudge the saltbag in a little farther. 
