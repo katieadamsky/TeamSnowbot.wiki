@@ -1,3 +1,7 @@
+*All the major tasks of the robot have been added now. Version 5 allows a synthesis of all the objectives, including many new functions to position in between each.*
+
+***
+
 V5_00
 *3/29/15*
 
