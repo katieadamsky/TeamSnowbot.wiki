@@ -25,4 +25,4 @@ Many positioning values in move_to_saltbag(), scoop(), position_to_buttons_final
 V5_20
 *3/30/15*
 
-Many more slight number adjustments.  
+Many more slight number adjustments.  saltholdingangle was decreased, the robot attempts to go up the ramp forwards in this version, and the distance travelled before the scoop drops was altered.
