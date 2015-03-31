@@ -31,3 +31,8 @@ V5_21
 *3/31/15*
 
 Slightly changing distance and angle values while moving to saltbag, up ramp, and to crank enabled the robot to correctly position to all 3. Note: the addition of penny weights to the front of the chassis allows the robot to move up the ramp at 40 percent motor power.
+
+V5_30
+*3/31/15*
+
+Modified many positioning values. Focused on positioning to crank, positioning to buttons, and garage.
