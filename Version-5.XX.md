@@ -26,3 +26,8 @@ V5_20
 *3/30/15*
 
 Many more slight number adjustments.  saltholdingangle was decreased, the robot attempts to go up the ramp forwards in this version, and the distance travelled before the scoop drops was altered.
+
+V5_21
+*3/31/15*
+
+Slightly changing distance and angle values while moving to saltbag, up ramp, and to crank enabled the robot to correctly position to all 3. Note: the addition of penny weights to the front of the chassis allows the robot to move up the ramp at 40 percent motor power.
