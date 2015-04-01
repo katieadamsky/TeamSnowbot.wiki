@@ -36,3 +36,8 @@ V5_30
 *3/31/15*
 
 Modified many positioning values. Focused on positioning to crank, positioning to buttons, and garage. Many old versions of functions were eliminated to enhance readability.
+
+V5_40
+*4/1/15*
+
+Robot was able to navigate the course fairly well, aside from getting stuck on the fence. Salt bag poke() moving distance was increased to make it more likely that it would make it into the garage.
