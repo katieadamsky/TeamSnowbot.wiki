@@ -41,3 +41,8 @@ V5_40
 *4/1/15*
 
 Robot was able to navigate the course fairly well, aside from getting stuck on the fence. Salt bag poke() moving distance was increased to make it more likely that it would make it into the garage.
+
+V5_50
+*4/1/15*
+
+Angles positioning to buttons were further adjusted. move_down_ramp was modified to not always check y minus.
