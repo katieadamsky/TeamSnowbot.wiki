@@ -35,4 +35,4 @@ Slightly changing distance and angle values while moving to saltbag, up ramp, an
 V5_30
 *3/31/15*
 
-Modified many positioning values. Focused on positioning to crank, positioning to buttons, and garage.
+Modified many positioning values. Focused on positioning to crank, positioning to buttons, and garage. Many old versions of functions were eliminated to enhance readability.
