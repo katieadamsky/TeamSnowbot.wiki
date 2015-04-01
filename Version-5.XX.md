@@ -46,3 +46,8 @@ V5_50
 *4/1/15*
 
 Angles positioning to buttons were further adjusted. move_down_ramp was modified to not always check y minus.
+
+V5_60-80
+*4/1/15*
+
+Positioning from crank to buttons was fine-tuned. Positioning between the crank and going back down the ramp is effective. Adding weights to the front affected scoop()'s ability to move, so these values are no longer effective. A bug in crank() getting it stuck in a while loop was removed.
