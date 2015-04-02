@@ -51,3 +51,8 @@ V5_60-80
 *4/1/15*
 
 Positioning from crank to buttons was fine-tuned. Positioning between the crank and going back down the ramp is effective. Adding weights to the front affected scoop()'s ability to move, so these values are no longer effective. A bug in crank() getting it stuck in a while loop was removed.
+
+V5_90
+*4/2/15*
+
+An attempt to fix the inaccuracies in the RPS was added, calibrate_x and calibrate_y. The check_x/y_plus/minus were also modified to accommodate this change.
