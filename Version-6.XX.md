@@ -2,4 +2,12 @@
 
 ***
 
-V6_10
+V6_10-30
+*4/2/15*
+
+Positioning all over the course was tweaked, with the help of the new calibration in the RPS positioning.
+
+V6_40
+*4/3/15*
+
+Code that the robot used to compete in the Individual Competition.
