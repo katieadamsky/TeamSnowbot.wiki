@@ -10,4 +10,4 @@ Positioning all over the course was tweaked, with the help of the new calibratio
 V6_40
 *4/3/15*
 
-Code that the robot used to compete in the Individual Competition.
+Code that the robot used to compete in the Individual Competition. Positioning to the buttons was accurate, but now high-powered enough.
