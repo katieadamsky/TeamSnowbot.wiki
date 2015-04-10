@@ -16,3 +16,8 @@ V7_20
 *4/8/15*
 
 Positioning values adjusted for speed and to minimize collisions. Oil pump switch code was finalized to allow it to hit the switch from either side. Servo angles for the pump switch were lowered. To turn the crank the full 360 degrees, the number of turns required on each course were measured, and added in to a switch case in crank().
+
+V7_30
+*4/10/15*
+
+PERFECT RUN
