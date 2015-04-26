@@ -20,4 +20,4 @@ Positioning values adjusted for speed and to minimize collisions. Oil pump switc
 V7_30
 *4/10/15*
 
-PERFECT RUN
+The robot now attains perfect runs most of the time, excluding mechanical malfunctions.
